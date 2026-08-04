@@ -1,0 +1,11 @@
+{
+  "name": "portfolio-shots",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Development helpers: capture project screenshots and cut out 3D art backdrops.",
+  "dependencies": {
+    "playwright": "^1.62.1",
+    "sharp": "^0.35.3"
+  }
+}
